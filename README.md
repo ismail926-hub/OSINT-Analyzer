@@ -65,7 +65,7 @@ OSINT-Analyzer/
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/OSINT-Analyzer.git
+git clone https://github.com/ismail926-hub/OSINT-Analyzer.git
 ```
 
 ## 2. Navigate to the project
